@@ -9,13 +9,13 @@
 
    Some advantages and disadvantages to be aware in choosing Python are: 
 
-Advantages: 
+**Advantages**: 
 1. Versatile - can be used for applications in several different domains from Natural Language Processing, Web Development to Machine Learning 
 2. Easy to learn 
 3. Extensible 
 4. Open Source - requires no investment 
 5. Amazing Community and resources 
 
-Disadvantages: 
+**Disadvantages**: 
 1. Slow - Because Python is an interpreted language, since it requires compilation as well as interpretation, compared to other programming languages like C, C++ or Julia
 2. Dynamic Typing - Prone to run-time errors and requires a lot of upfront testing 
