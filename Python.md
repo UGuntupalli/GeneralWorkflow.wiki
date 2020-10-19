@@ -6,3 +6,16 @@
 5. [Real Python](https://realpython.com/) 
 
    The above is just some of the resources I have found to be useful and I would encourage anyone interested to use these as a reference only, but also encourage them to continue to use any resources they may find to help them learn. 
+
+   Some advantages and disadvantages to be aware in choosing Python are: 
+
+Advantages: 
+1. Versatile - can be used for applications in several different domains from Natural Language Processing, Web Development to Machine Learning 
+2. Easy to learn 
+3. Extensible 
+4. Open Source - requires no investment 
+5. Amazing Community and resources 
+
+Disadvantages: 
+1. Slow - Because Python is an interpreted language, since it requires compilation as well as interpretation
+2. Dynamic Typing - Prone to run-time errors and requires a lot of upfront testing 
