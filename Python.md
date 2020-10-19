@@ -17,5 +17,5 @@ Advantages:
 5. Amazing Community and resources 
 
 Disadvantages: 
-1. Slow - Because Python is an interpreted language, since it requires compilation as well as interpretation
+1. Slow - Because Python is an interpreted language, since it requires compilation as well as interpretation, compared to other programming languages like C, C++ or Julia
 2. Dynamic Typing - Prone to run-time errors and requires a lot of upfront testing 
