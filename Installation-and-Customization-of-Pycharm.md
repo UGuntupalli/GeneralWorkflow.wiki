@@ -1,6 +1,7 @@
-This page tries to details the installation and customization of Pycharm - community edition. For simple usage, professional edition is not available, the biggest drawback of using the community edition is the absence of Jupyter notebook integration. So, if the package that you want to use has Jupyter notebooks, then Pycharm community edition will not be able to support opening or executing the notebook. Other than that, Pycharm should be able to serve all the needs of your package. If the package you are interested in requires usage of notebooks, you can adopt one of the two following options: 
+This page tries to detail the installation and customization of Pycharm - community edition. For free usage, professional edition is not available, the biggest drawback of using the community edition is the absence of Jupyter notebook integration. So, if the package that you want to use has Jupyter notebooks, then Pycharm community edition will not be able to support opening or executing the notebook. Other than that, Pycharm should be able to serve all the needs of your package. If the package you are interested in requires usage of notebooks, you can adopt one of the following options: 
 1. Pycharm along with Jupyter notebook 
 2. Visual Studio Code 
+3. Jupyter Notebooks
 
 **Installation Instructions for Pycharm**: 
 1. Download Pycharm Community Edition from [Pycharm website](https://www.jetbrains.com/pycharm/download/#section=windows)
@@ -23,15 +24,11 @@ This page tries to details the installation and customization of Pycharm - commu
 
 ![PycharmLaunch](https://user-images.githubusercontent.com/47903157/96541250-7dad6300-1254-11eb-8b64-48da732e6448.png)
 
-5. Customize Pycharm 
+5. Pycharm Theme Selection  
 
 ![PycharmThemeCustomization](https://user-images.githubusercontent.com/47903157/96541567-278cef80-1255-11eb-81d0-5bec301d6499.PNG)
 
 ![StartUsingPycharm](https://user-images.githubusercontent.com/47903157/96541869-c285c980-1255-11eb-8825-364429725930.png)
-
-![PycharmPluginSelection](https://user-images.githubusercontent.com/47903157/96542693-7d629700-1257-11eb-9cdf-06c5869c82d0.png)
-
-![PycharmCSVPlugin](https://user-images.githubusercontent.com/47903157/96542915-07aafb00-1258-11eb-8f56-a501b32df477.png)
 
 6. Get package from repository. To get a package from a version control source like GitHub or Bitbucket: 
 
@@ -40,4 +37,23 @@ This page tries to details the installation and customization of Pycharm - commu
 ![PycharmGitCloneRepository](https://user-images.githubusercontent.com/47903157/96543920-53f73a80-125a-11eb-8ed8-776b99e99f11.png)
 
 ![ClonedProjectInPycharm](https://user-images.githubusercontent.com/47903157/96543978-74bf9000-125a-11eb-858e-94fcc558b010.png)
+
+7. Customize Pycharm: Pycharm while is a comprehensive IDE in itself, it also has a lot of plugins that help extend the functionality that is available through the base edition of Pycharm. Some useful plugins to install and the process of installing them is explained below. Some useful plugins that could be helpful depending on the extent of usage of code are: 
+>1.[Better Comments](https://plugins.jetbrains.com/plugin/10850-better-comments)
+
+>2.[Rainbow Brackets](https://plugins.jetbrains.com/plugin/10080-rainbow-brackets)
+
+>3.[CSV Plugin](https://plugins.jetbrains.com/plugin/10037-csv-plugin) 
+
+>4.[Sonar Lint](https://plugins.jetbrains.com/plugin/7973-sonarlint)
+
+>5.[Live Coding](https://plugins.jetbrains.com/plugin/9742-live-coding-in-python) 
+
+
+   The process for installing a plugin is as follows: 
+
+![PycharmSettings](https://user-images.githubusercontent.com/47903157/97067437-0b00f800-1572-11eb-9ac1-f21870caf6eb.png)
+
+![PycharmPluginInstall](https://user-images.githubusercontent.com/47903157/97067439-0e947f00-1572-11eb-98c0-36ba86f23d4f.png)
+
 
