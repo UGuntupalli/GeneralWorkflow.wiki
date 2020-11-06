@@ -14,7 +14,7 @@ Some honorable mentions include:
 
 Listed below is my personal opinion on how I selected the IDE from my experience which may or may not be the same as the opinion held by several different people who work with Python in different domains. So, please keep in mind that the following is a _**personal**_ opinion. In an inverted order, how I have ruled out the options that are listed above: 
 
-1. **Atom**: While it was very promising, the following shortcomings helped me rule Atom put
+1. **Atom**: While it was very promising, the following shortcomings helped me rule Atom out
 * Very hard to find the required plugins that work. Requires a lot of work and research to get going 
 * Does not have a fixed list of starter plugins that makes it easy for an user to get started 
 * Development has taken a backseat after VSCode and Microsoft's acquisition of GitHub
