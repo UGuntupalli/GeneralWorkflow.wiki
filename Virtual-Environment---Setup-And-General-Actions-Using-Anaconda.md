@@ -1,0 +1,25 @@
+A virtual environment is a networked application that allows a user to interact with both the computing environment and the work of other users. Email, chat, web-based document sharing applications are all examples of virtual environments. Simply put, it is a networked common operating space. It is good practice to setup a virtual environment for each project to keep things isolated and avoiding spill-overs and unnecessary overhead. So, it is very helpful to get familiar with the process of setting up a virtual environment. While there are a lot of different virtual environment managers that are available and they have different requirements and processes, to keeps things uniform, straightforward and simple, a unified approach would be helpful. This is a very helpful [resource](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for common questions regarding Virtual Environments using Anaconda. 
+
+# Setting Up A New Virtual Environment
+## Using Anaconda Prompt
+Anaconda Prompt is a command line editor which runs using `cmd.exe` is the command line interface to Anaconda. Anaconda comes pre-loaded with an environment called `base`. This environment contains some of the most used python packages in it. Following are a few helpful steps: 
+1. Create a new environment called `demo` 
+
+> `conda create --name demo` 
+
+> ![Anaconda_Prompt_New_Virtual_Environment](https://user-images.githubusercontent.com/47903157/98604669-579e4000-22a1-11eb-9ad5-be10e22ebd72.PNG)
+
+2. At this point, besides the default `base` environment, we have also created a new virtual environment called `demo`. To get a list of all the environments, we can do the following. 
+
+> `conda info --envs`
+
+> ![List_Of_Conda_Virtual_Environments](https://user-images.githubusercontent.com/47903157/98623395-cfcc2c00-22c8-11eb-9012-96304a8cfbbf.png)
+
+3. As you will notice, the current active virtual environment is the default `base` environment. In order to activate a virtual environment, the following command could be used. You will notice upon the execution of the command, that the command prompt now has been set to `demo` which means that the environment has been activated
+
+> `conda activate demo` 
+
+> ![Activate_Virtual_Environment](https://user-images.githubusercontent.com/47903157/98624333-ccd23b00-22ca-11eb-9a1c-511d7558573d.png)
+
+4. When an environment is activated, we could
+## Using Anaconda Navigator 
