@@ -21,5 +21,24 @@ Anaconda Prompt is a command line editor which runs using `cmd.exe` is the comma
 
 > ![Activate_Virtual_Environment](https://user-images.githubusercontent.com/47903157/98624333-ccd23b00-22ca-11eb-9a1c-511d7558573d.png)
 
-4. When an environment is activated, we could
+4. When an environment is activated, we could check the packages that are already installed in the environment
+
+>`conda list` 
+
+> ![List_Of_Packages_Installed](https://user-images.githubusercontent.com/47903157/98763912-eb523800-2397-11eb-8c04-8a7979706eba.png)
+
+  As expected, this environment does not have any packages installed. Let us install a few packages and then try the same command again 
+
+> `conda install pip` 
+
+> `conda list` 
+
+> ![Pip_Install](https://user-images.githubusercontent.com/47903157/98765047-687eac80-239a-11eb-9a9b-fa9cb2716265.png)
+
+> ![Pip_Install_Conda_List](https://user-images.githubusercontent.com/47903157/98765302-18ecb080-239b-11eb-8693-3795bdddee9e.png)
+
+
 ## Using Anaconda Navigator 
+1. Create a new environment called `demo` 
+
+![New_Environment_Navigator](https://user-images.githubusercontent.com/47903157/98769582-7550cf80-239d-11eb-96d5-6ee97fc2821b.png)
