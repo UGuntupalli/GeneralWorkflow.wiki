@@ -56,10 +56,12 @@ is `requirements.txt`, however typically while using Anaconda `environment.yml` 
 a virtual environment using both Anaconda Prompt as well as Anaconda Navigator.
 
 ## Using Anaconda Prompt
-1.Navigate to the location where the `environment.yml` file exists. Run the following command to install the virtual environment
+Navigate to the location where the `environment.yml` file exists. Run the following command to install the virtual environment
 
 > `conda env create -f environment.yml` 
 
-
+> ![Anaconda_Prompt_Environment_yml](https://user-images.githubusercontent.com/47903157/98898547-1e193080-246b-11eb-9f43-430c227c96fb.png)
 
 ## Using Anaconda Navigator 
+
+> ![Anaconda_Navigator_Environment_yml](https://user-images.githubusercontent.com/47903157/98899559-02af2500-246d-11eb-9134-08bb25f20dd5.png)
