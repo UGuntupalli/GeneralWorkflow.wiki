@@ -51,8 +51,11 @@ This page tries to detail the installation and customization of Pycharm - commun
 
 
    The process for installing a plugin is as follows: 
+* > To access plugins in Pycharm, one needs to access it via File > Settings > Plugins
 
 ![PycharmSettings](https://user-images.githubusercontent.com/47903157/97067437-0b00f800-1572-11eb-9ac1-f21870caf6eb.png)
+
+* > After reaching the Plugins screen as shown above, you can search for any of the desired plugins and install it as shown below
 
 ![PycharmPluginInstall](https://user-images.githubusercontent.com/47903157/97067439-0e947f00-1572-11eb-98c0-36ba86f23d4f.png)
 
