@@ -6,4 +6,5 @@ Centralized version control works in a client-server relationship where there is
 
 Distributed version control which is the newer category is a little harder to understand, but serves our purposes well. Popular clients are Git and Mercurial. We will be using Git for all our needs. 
 
-Git is integrated into many of the advanced IDE's we use today like Pycharm, VSCode etc. and this is a huge convenience. Other IDE's like Jupyter and Spyder do not offer git integration and require the use of special command line or GUI tools.
+Git is integrated into many of the advanced IDE's we use today like Pycharm, VSCode etc. and this is a huge convenience. Other IDE's like Jupyter and Spyder do not offer git integration and require the use of special command line or GUI clients like Sourcetree or Git-SCM. Even though the ability to perform Git actions is integrated into IDE, a client still needs to be installed on your machine to help the IDE facilitate these Git actions. To install a Git client like Git-SCM, download a copy of Git-SCM from [here](https://git-scm.com/downloads) and accept the defaults. 
+
